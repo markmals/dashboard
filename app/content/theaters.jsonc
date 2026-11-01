@@ -1,15 +1,5 @@
 [
     {
-        "id": "whalefall",
-        "title": "Whalefall",
-        "link": "https://www.themoviedb.org/movie/1255833-whalefall",
-        "release": "2026-10-16",
-        "genre": "Thriller",
-        "runningTime": "1h 40m",
-        "trailer": "https://youtu.be/67ho3OxCmmM",
-        "poster": "https://image.tmdb.org/t/p/original/wse4S4EuVHSNk9yzsjhdRLmipXk.jpg"
-    },
-    {
         "id": "klara-and-the-sun",
         "title": "Klara and the Sun",
         "link": "https://www.themoviedb.org/movie/858035-klara-and-the-sun",
