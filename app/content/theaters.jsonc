@@ -1,34 +1,34 @@
 [
-    {
-        "id": "klara-and-the-sun",
-        "title": "Klara and the Sun",
-        "link": "https://www.themoviedb.org/movie/858035-klara-and-the-sun",
-        "release": "2026-10-23",
-        "genre": "Sci-Fi, Drama",
-        "runningTime": "1h 57m",
-        "poster": "https://www.themoviedb.org/t/p/w1280/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
-        "trailer": "https://youtube.com/watch?v=wixzainceAE"
-    },
-    {
-        "id": "breeder",
-        "title": "Breeder",
-        "link": "https://www.themoviedb.org/movie/1496696-breeder",
-        "release": "2026-10-28",
-        "genre": "Horror, Thriller",
-        "runningTime": "1h 37m",
-        "trailer": "https://youtu.be/9MeILB0M274",
-        "poster": "https://image.tmdb.org/t/p/original/alsb3UC17kxIcytLWvwkmL0STgU.jpg"
-    },
-    {
-        "id": "club-kid",
-        "title": "Club Kid",
-        "link": "https://www.themoviedb.org/movie/1585239-club-kid",
-        "release": "2026-11-06",
-        "genre": "Comedy, Drama",
-        "runningTime": "2h 6m",
-        "trailer": "https://youtu.be/guKEdb_iRXw",
-        "poster": "https://image.tmdb.org/t/p/original/3CdM37GtEDMAp7fGlRn9MCpFjn1.jpg"
-    },
+    // {
+    //     "id": "klara-and-the-sun",
+    //     "title": "Klara and the Sun",
+    //     "link": "https://www.themoviedb.org/movie/858035-klara-and-the-sun",
+    //     "release": "2026-10-23",
+    //     "genre": "Sci-Fi, Drama",
+    //     "runningTime": "1h 57m",
+    //     "poster": "https://www.themoviedb.org/t/p/w1280/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+    //     "trailer": "https://youtube.com/watch?v=wixzainceAE"
+    // },
+    // {
+    //     "id": "breeder",
+    //     "title": "Breeder",
+    //     "link": "https://www.themoviedb.org/movie/1496696-breeder",
+    //     "release": "2026-10-28",
+    //     "genre": "Horror, Thriller",
+    //     "runningTime": "1h 37m",
+    //     "trailer": "https://youtu.be/9MeILB0M274",
+    //     "poster": "https://image.tmdb.org/t/p/original/alsb3UC17kxIcytLWvwkmL0STgU.jpg"
+    // },
+    // {
+    //     "id": "club-kid",
+    //     "title": "Club Kid",
+    //     "link": "https://www.themoviedb.org/movie/1585239-club-kid",
+    //     "release": "2026-11-06",
+    //     "genre": "Comedy, Drama",
+    //     "runningTime": "2h 6m",
+    //     "trailer": "https://youtu.be/guKEdb_iRXw",
+    //     "poster": "https://image.tmdb.org/t/p/original/3CdM37GtEDMAp7fGlRn9MCpFjn1.jpg"
+    // },
     {
         "id": "wild-horse-nine",
         "title": "Wild Horse Nine",
