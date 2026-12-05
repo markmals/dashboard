@@ -115,5 +115,31 @@
         "genre": "Fantasy, Adventure",
         "trailer": "https://youtu.be/gDJ-ini7fF0",
         "poster": "https://image.tmdb.org/t/p/original/yrqR0qquy4JOfqZCsFJV7vJoOSh.jpg"
+    },
+    {
+        "id": "wife-and-dog",
+        "title": "Wife & Dog",
+        "link": "https://www.themoviedb.org/movie/1290000-wife-dog",
+        "release": "2027-02-19",
+        "genre": "Drama, Thriller",
+        "trailer": "https://youtu.be/qfoQF9k9HQQ"
+    },
+    {
+        "id": "gatto",
+        "title": "Gatto",
+        "link": "https://www.themoviedb.org/movie/1497464-gatto",
+        "release": "2027-03-05",
+        "genre": "Animation, Comedy",
+        "trailer": "https://youtu.be/fq7Q-dtIZeM",
+        "poster": "https://image.tmdb.org/t/p/original/jNDWZ8hV7LHATIhaA3pDV5iWWcZ.jpg"
+    },
+    {
+        "id": "star-wars-starfighter",
+        "title": "Star Wars: Starfighter",
+        "link": "https://www.themoviedb.org/movie/1417668-star-wars-starfighter",
+        "release": "2027-05-28",
+        "genre": "Sci-Fi, Adventure",
+        "trailer": "https://youtu.be/-2--8j4JRcI",
+        "poster": "https://image.tmdb.org/t/p/original/2LJy4MIFK658ix4mWHYwBAS6aKv.jpg"
     }
 ]
