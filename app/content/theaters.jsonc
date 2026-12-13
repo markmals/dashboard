@@ -1,8 +1,9 @@
 [
     {
+        "id": "club-kid",
         "title": "Club Kid",
         "link": "https://www.themoviedb.org/movie/1585239-club-kid",
-        "year": "2026",
+        "release": "2026-11-06",
         "genre": "Comedy, Drama",
         "runningTime": "2h 6m",
         "trailer": "https://youtu.be/guKEdb_iRXw",
