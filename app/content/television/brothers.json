@@ -2,9 +2,10 @@
     "title": "Brothers",
     "link": "https://www.themoviedb.org/tv/250203-brothers",
     "genre": "Comedy",
-    "status": "upcoming",
+    "status": "returning",
     "seasons": 1,
     "premiere": "2026-09-22",
     "finale": "2026-11-03",
-    "poster": "https://is1-ssl.mzstatic.com/image/thumb/OWfEJ8OiIM6LYe7hUmBsaA/2000x3000CA.TVA23C01.jpg"
+    "poster": "https://is1-ssl.mzstatic.com/image/thumb/OWfEJ8OiIM6LYe7hUmBsaA/2000x3000CA.TVA23C01.jpg",
+    "trailer": "https://youtube.com/watch?v=fIKFnzIcfcA"
 }
