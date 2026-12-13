@@ -1,11 +1,5 @@
 [
     {
-        "id": "boomont-hotel",
-        "title": "Go to the Boomont Hotel",
-        "link": "https://theboomont.com",
-        "thumbnail": "https://theboomont.com/wp-content/uploads/2025/08/C291EB13-6098-4A08-B034-F836A0D46C6B-1536x2048.jpg"
-    },
-    {
         "id": "get-photos-developed",
         "title": "Get Photos Developed",
         "link": "https://prismafilmlab.com",
@@ -24,18 +18,6 @@
         "thumbnail": "https://flightmuseum.com/wp-content/uploads/2024/02/aerial-shot.jpg"
     },
     {
-        "id": "dallas-comedy-club",
-        "title": "See Live Comedy at Dallas Comedy Club",
-        "link": "https://dallas-comedyclub.com/",
-        "thumbnail": "https://dallas-comedyclub.com/wp-content/uploads/2025/12/18-_MG_0314-1024x683.jpg"
-    },
-    {
-        "id": "texas-rangers",
-        "title": "Watch a Texas Rangers Game",
-        "link": "https://www.mlb.com/rangers",
-        "thumbnail": "https://globelifefield.com/wp-content/uploads/2022/10/20210203_Catch_GLF__RL_8513-800x480.jpg"
-    },
-    {
         "id": "dallas-museum-of-art",
         "title": "Visit the Dallas Museum of Art",
         "link": "https://dma.org/",
@@ -46,24 +28,6 @@
         "title": "Visit the Meadows Museum",
         "link": "https://meadowsmuseumdallas.org/",
         "thumbnail": "https://meadowsmuseumdallas.org/wp-content/uploads/2020/12/360_slider-1.jpg"
-    },
-    {
-        "id": "angelika-film-center",
-        "title": "See a Movie at the Angelika",
-        "link": "https://angelikafilmcenter.com/dallas",
-        "thumbnail": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.boxofficepro.com%2Fwp-content%2Fuploads%2F2020%2F01%2FAngelikaDallas_ExteriorFinal.jpg&f=1&nofb=1&ipt=ff760cedc3d17415184200d274d7ca028da458792b0e25bd8ed0e4ddd7bc86c1"
-    },
-    {
-        "id": "stomping-ground-comedy",
-        "title": "See a Show at Stomping Ground Comedy",
-        "link": "https://stompinggroundcomedy.org/",
-        "thumbnail": "https://stompinggroundcomedy.org/wp-content/uploads/2021/08/Student-Showcase-001-1024x683.jpg"
-    },
-    {
-        "id": "texas-theatre",
-        "title": "See a Movie at the Texas Theatre",
-        "link": "https://thetexastheatre.com/",
-        "thumbnail": "https://thetexastheatre.com/sites/default/files/styles/wide/public/gallery-photos/TT-001_medium.jpg.webp?itok=CvXSlRix"
     },
     {
         "id": "dallas-contemporary",
