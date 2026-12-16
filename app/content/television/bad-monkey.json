@@ -4,8 +4,7 @@
     "genre": ["Comedy", "Drama"],
     "status": "airing",
     "seasons": 2,
-    "premiere": "2026-12-01",
     "finale": "2027-02-02",
-    "poster": "https://image.tmdb.org/t/p/original/fGKrEtBI5MRTXZ47c3C4MqczP9N.jpg",
-    "trailer": "https://youtu.be/RokJ4M2UjNc"
+    "trailer": "https://youtu.be/RokJ4M2UjNc",
+    "poster": "https://image.tmdb.org/t/p/original/fGKrEtBI5MRTXZ47c3C4MqczP9N.jpg"
 }

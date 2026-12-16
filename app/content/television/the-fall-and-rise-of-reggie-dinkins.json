@@ -4,8 +4,7 @@
     "genre": "Comedy",
     "status": "airing",
     "seasons": 2,
-    "premiere": "2026-11-02",
     "finale": "2027-01-04",
-    "poster": "https://image.tmdb.org/t/p/original/lrF8Ve4GoazCalfbrSY52tUIXSN.jpg",
-    "trailer": "https://youtube.com/watch?v=PKl5044-FTc"
+    "trailer": "https://youtube.com/watch?v=PKl5044-FTc",
+    "poster": "https://image.tmdb.org/t/p/original/lrF8Ve4GoazCalfbrSY52tUIXSN.jpg"
 }

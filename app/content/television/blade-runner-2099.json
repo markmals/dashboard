@@ -4,8 +4,6 @@
     "genre": "Drama",
     "status": "ended",
     "seasons": 1,
-    "premiere": "2026-11-24",
-    "finale": "2026-11-24",
-    "poster": "https://image.tmdb.org/t/p/original/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-    "trailer": "https://youtube.com/watch?v=1d4x_eSdqNc"
+    "trailer": "https://youtube.com/watch?v=1d4x_eSdqNc",
+    "poster": "https://image.tmdb.org/t/p/original/d8IKBDXQvj3d6clsjqydT4xcw14.jpg"
 }
