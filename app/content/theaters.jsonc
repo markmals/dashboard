@@ -20,26 +20,6 @@
         "poster": "https://image.tmdb.org/t/p/original/jNcZH8yplxttRlf0wwqfGGMKHxX.jpg"
     },
     {
-        "id": "the-further-mis-adventures-of-cliff-booth",
-        "title": "The Further Mis-Adventures Of Cliff Booth",
-        "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth",
-        "release": "2026-11-25",
-        "genre": "Drama, Comedy",
-        "runningTime": "2h 21m",
-        "trailer": "https://youtube.com/watch?v=RjEZaUBbUvU",
-        "poster": "https://image.tmdb.org/t/p/original/7MVS7btgeVPmliDKG84aOiOyqO8.jpg"
-    },
-    {
-        "id": "november-1963",
-        "title": "November 1963",
-        "link": "https://www.themoviedb.org/movie/1287520-november-1963",
-        "release": "2026-12-04",
-        "genre": "History, Crime",
-        "runningTime": "1h 47m",
-        "trailer": "https://youtu.be/8N9e-skJ3hw",
-        "poster": "https://image.tmdb.org/t/p/original/k5qNgwnnAjKGFN9N5v7KHYjev9R.jpg"
-    },
-    {
         "id": "behemoth",
         "title": "Behemoth!",
         "link": "https://www.themoviedb.org/movie/1452168-behemoth",
