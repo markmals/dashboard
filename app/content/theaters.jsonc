@@ -5,7 +5,7 @@
         "link": "https://www.themoviedb.org/movie/1585239-club-kid",
         "release": "2026-11-06",
         "genre": "Comedy, Drama",
-        "runningTime": "2h 6m",
+        "runningTime": "2h 2m",
         "trailer": "https://youtu.be/guKEdb_iRXw",
         "poster": "https://image.tmdb.org/t/p/original/3CdM37GtEDMAp7fGlRn9MCpFjn1.jpg"
     },
@@ -15,7 +15,7 @@
         "link": "https://www.themoviedb.org/movie/1567605-ebenezer-a-christmas-carol",
         "release": "2026-11-13",
         "genre": "Fantasy, Drama",
-        "runningTime": "2h",
+        "runningTime": "1h 55m",
         "poster": "https://image.tmdb.org/t/p/original/wmuMZrelOQBAN2KlA30yOIeIUJl.jpg",
         "trailer": "https://youtube.com/watch?v=A7lyvgnDuDE"
     },
@@ -25,7 +25,7 @@
         "link": "https://www.themoviedb.org/movie/1300968-the-hunger-games-sunrise-on-the-reaping",
         "release": "2026-11-20",
         "genre": "Sci-Fi, Action",
-        "runningTime": "2h 38m",
+        "runningTime": "2h 39m",
         "trailer": "https://youtu.be/a0Ptnzz4jAw",
         "poster": "https://image.tmdb.org/t/p/original/jNcZH8yplxttRlf0wwqfGGMKHxX.jpg"
     },
@@ -35,6 +35,7 @@
         "link": "https://www.themoviedb.org/movie/1457866-the-adventures-of-cliff-booth",
         "release": "2026-11-25",
         "genre": "Drama, Comedy",
+        "runningTime": "2h 21m",
         "trailer": "https://youtube.com/watch?v=RjEZaUBbUvU",
         "poster": "https://image.tmdb.org/t/p/original/7MVS7btgeVPmliDKG84aOiOyqO8.jpg"
     },
@@ -44,7 +45,7 @@
         "link": "https://www.themoviedb.org/movie/1287520-november-1963",
         "release": "2026-12-04",
         "genre": "History, Crime",
-        "runningTime": "2h",
+        "runningTime": "1h 47m",
         "trailer": "https://youtu.be/8N9e-skJ3hw",
         "poster": "https://image.tmdb.org/t/p/original/k5qNgwnnAjKGFN9N5v7KHYjev9R.jpg"
     },
@@ -74,7 +75,7 @@
         "link": "https://www.themoviedb.org/movie/1421903-werwulf",
         "release": "2026-12-25",
         "genre": "Horror, Mystery",
-        "runningTime": "2h",
+        "runningTime": "2h 1m",
         "trailer": "https://youtube.com/watch?v=cmjpadVj-Vk",
         "poster": "https://image.tmdb.org/t/p/original/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg"
     },
@@ -84,7 +85,7 @@
         "link": "https://www.themoviedb.org/movie/1492198-artificial",
         "release": "2026-12-25",
         "genre": "Comedy, Drama",
-        "runningTime": "2h 20m",
+        "runningTime": "2h 21m",
         "trailer": "https://youtu.be/rDZplZFnbOk",
         "poster": "https://image.tmdb.org/t/p/original/2bz0HPE8OFOqnyvl8sCdVDIg1KX.jpg"
     },
@@ -110,7 +111,7 @@
         "id": "wife-and-dog",
         "title": "Wife & Dog",
         "link": "https://www.themoviedb.org/movie/1290000-wife-dog",
-        "release": "2027-02-19",
+        "release": "2027-02-12",
         "genre": "Drama, Thriller",
         "trailer": "https://youtu.be/qfoQF9k9HQQ",
         "poster": "https://image.tmdb.org/t/p/original/aRgu6xEsq3T7LcX0t0NzV6O5eYZ.jpg"
