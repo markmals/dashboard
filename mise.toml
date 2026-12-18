@@ -87,4 +87,4 @@ run = "react-router typegen"
 [tasks.typecheck]
 description = "Typecheck the entire project"
 depends = "typegen:*"
-run = "tsc -b --noEmit"
+run = "tsrs -b --noEmit"
